@@ -1,4 +1,5 @@
 ---
+searchable: false
 title: "Introduction to Economics"
 summary: Teaching Assistant
 tags:

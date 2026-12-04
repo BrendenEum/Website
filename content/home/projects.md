@@ -2,6 +2,7 @@
 widget: portfolio
 widget_id: current-projects
 headless: true
+active: false
 weight: 3
 title: Current Projects
 subtitle: ""

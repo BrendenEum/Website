@@ -1,4 +1,5 @@
 ---
+searchable: false
 title: Caltech Summer Undergraduate Research Fellow (SURF) Co-Mentor
 summary: Co-Mentor
 tags:

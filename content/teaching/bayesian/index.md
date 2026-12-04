@@ -1,4 +1,5 @@
 ---
+searchable: false
 title: Bayesian Statistics
 summary: Teaching Assistant
 tags:

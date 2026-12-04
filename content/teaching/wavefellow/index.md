@@ -1,4 +1,5 @@
 ---
+searchable: false
 title: Caltech WAVE Fellow Co-Mentor
 summary: Co-Mentor
 tags:

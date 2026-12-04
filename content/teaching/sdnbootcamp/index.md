@@ -1,4 +1,5 @@
 ---
+searchable: false
 title: Social & Decision Neuroscience Graduate Bootcamp
 summary: Instructor
 tags:

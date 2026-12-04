@@ -1,4 +1,5 @@
 ---
+searchable: false
 title: Teaching Portfolio
 summary: 
 tags:

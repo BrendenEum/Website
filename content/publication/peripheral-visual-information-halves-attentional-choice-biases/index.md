@@ -22,6 +22,7 @@ abstract: "A growing body of research has shown that simple choices involve the
   and suggest that individuals might be influenceable by settings in which only
   one item is shown at a time, such as e-commerce."
 draft: false
+searchable: false
 featured: true
 tags:
   - peripheral

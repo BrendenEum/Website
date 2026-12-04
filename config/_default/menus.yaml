@@ -7,15 +7,9 @@ main:
   - name: "  Home  "
     url: '#about'
     weight: 10
-  - name: "  Publications  "
-    url: 'https://www.brendeneum.com/publications/'
-    weight: 20
   - name: "  CV  "
     url: uploads/cv.pdf
     weight: 30
-  - name: "  Teaching  "
-    url: 'https://www.brendeneum.com/teaching/'
-    weight: 40
   - name: "  Late Night Bayes ☾ "
     url: 'https://www.brendeneum.com/latenightbayes/'
     weight: 50

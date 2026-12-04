@@ -2,6 +2,7 @@
 widget: pages
 widget_id: selected-publications
 headless: true
+active: false
 weight: 2
 title: Selected Publications
 subtitle: ""
