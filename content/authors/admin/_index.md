@@ -48,7 +48,7 @@ I am currently a Postdoctoral Fellow in the Marketing Department at the Rotman S
 
 My research focuses on **brains in markets**: how cognitive principles of the choice process have measurable consequences for market regularities, like demand, prices, and welfare.
 
-{{< figure src="brains_in_markets.png" width="80%" >}}
+{{< figure src="brains_in_markets.png" width="60%" >}}
 
 I received my [Ph.D. in Social and Decision Neuroscience](https://www.hss.caltech.edu/graduate-studies/social-and-decision-neuroscience-phd-program) from Caltech, where I was advised by [Antonio Rangel](https://www.rnl.caltech.edu/) and supported by the [Chen Graduate Research Fellowship](https://neuroscience.caltech.edu/people/chen-graduate-fellows/2019-2020). Before that, I was as a [predoctoral fellow at Columbia Business School](https://business.columbia.edu/research-resources/research-opportunities/predoctoral-staff-associates) (Economics Division) for two years and earned an M.A. in Economics from Columbia University.
 
